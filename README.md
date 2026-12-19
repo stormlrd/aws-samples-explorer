@@ -1,5 +1,7 @@
 # AWS Samples Repository Explorer
 
+[![Support this project on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/silentimperium)
+
 A Streamlit app to explore and discover repositories from the AWS Samples GitHub organization.
 
 ## Setup
